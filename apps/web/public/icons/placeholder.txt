@@ -1,0 +1,11 @@
+PWA Icons Placeholder
+
+Replace these with actual icons:
+- icon-192x192.png
+- icon-512x512.png
+- apple-touch-icon.png (180x180)
+- favicon-32x32.png
+- favicon-16x16.png
+- favicon.ico
+
+Recommended tool: https://realfavicongenerator.net/
